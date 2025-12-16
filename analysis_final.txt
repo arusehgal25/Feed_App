@@ -1,0 +1,5 @@
+﻿Analyzing Feed App...                                           
+
+   info - Don't invoke 'print' in production code - lib\main.dart:20:5 - avoid_print
+
+

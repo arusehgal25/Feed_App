@@ -1,0 +1,12 @@
+﻿Analyzing Feed App...                                           
+
+   info - Don't invoke 'print' in production code - lib\main.dart:20:5 - avoid_print
+  error - The class 'GoogleSignIn' doesn't have an unnamed constructor - lib\services\auth_service.dart:7:38 - new_with_undefined_constructor_default
+  error - The method 'signIn' isn't defined for the type 'GoogleSignIn' - lib\services\auth_service.dart:15:67 - undefined_method
+   info - Uses 'await' on an instance of 'GoogleSignInAuthentication', which is not a subtype of 'Future' - lib\services\auth_service.dart:19:11 - await_only_futures
+  error - The getter 'accessToken' isn't defined for the type 'GoogleSignInAuthentication' - lib\services\auth_service.dart:22:33 - undefined_getter
+   info - The imported package 'intl' isn't a dependency of the importing package - lib\widgets\feed_item.dart:3:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:intl/intl.dart' - lib\widgets\feed_item.dart:3:8 - uri_does_not_exist
+  error - The method 'DateFormat' isn't defined for the type 'FeedItem' - lib\widgets\feed_item.dart:28:15 - undefined_method
+
+
